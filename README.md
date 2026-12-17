@@ -2,7 +2,7 @@
 
 CSCI E-116 (Dynamic Modeling and Forecasting in Big Data) final project, Jonah Neugeboren, December 2026.
 
-**Live dashboard:** _link to be added after deployment._ The free host puts apps to sleep after a period of
+**Live dashboard:** https://cordoba-heat-forecast.streamlit.app/ The free host puts apps to sleep after a period of
 inactivity: if you see a "wake this app up" page, click the button and wait about 30 seconds.
 
 ## What this project is
