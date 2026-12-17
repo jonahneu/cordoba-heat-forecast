@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/*.zip
+.env
+
+# local-only files
+*.bak*
+notebooks/bak_cleanup/
+data/processed/live_cache.csv
+PICKUP_NOTES.md

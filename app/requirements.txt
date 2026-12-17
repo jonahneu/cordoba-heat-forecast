@@ -1,0 +1,7 @@
+# Minimal dependencies for the hosted dashboard (app/app.py).
+# The full environment for the notebooks (Prophet, torch, Chronos, ...) is in the repo-root requirements.txt.
+streamlit==1.66.1
+altair==6.3.0
+pandas==3.1.1
+numpy==2.5.4
+requests==2.34.2
